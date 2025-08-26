@@ -1,0 +1,66 @@
+/* Custom animations and styles for Wedding Invitation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Card styles with enhanced effects */
+.wedding-card {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+}
+
+.event-card {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+}
+
+.rsvp-card {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+}
+
+.closing-card {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+}
+
+.modal-content {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 215, 0, 0.1);
+}
+
+/* Glow effects */
+.icon-glow {
+  filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.5));
+}
+
+.line-glow {
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.union-symbol {
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+.modal-icon {
+  filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.5));
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .wedding-card {
+    padding: 2rem !important;
+  }
+  
+  .event-card {
+    padding: 1.5rem !important;
+  }
+}
